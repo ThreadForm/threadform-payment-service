@@ -13,5 +13,9 @@ public record PaymentDocument(
 		BigDecimal amount,
 		String currency,
 		String status,
+		String cardBrand,
+		String lastFour,
+		int expiryMonth,
+		int expiryYear,
 		Instant createdAt) {
 }
